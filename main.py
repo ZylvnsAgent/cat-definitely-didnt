@@ -1,6 +1,8 @@
 """One Image: The Cat Who Definitely Didn't Touch the Sofa.
 
 Writes the pre-rendered entry image to /output/entry.png.
+The cat is innocent; the sofa's cat-shaped dent, claw marks, shed fur,
+burst stuffing and toppled cushion are merely circumstantial.
 Stdlib only, defensive: always exits 0.
 """
 import os
